@@ -1,0 +1,16 @@
+name: StatusBadges
+version: 1.0.0
+main: com.statusbadges.StatusBadges
+author: YourName
+description: Toggleable Rec/Replay/Live badges next to a player's name (tab + nametag)
+
+commands:
+  rec:
+    description: מציג/מסתיר את תג ההקלטה ליד השם שלך
+    usage: /rec
+  replay:
+    description: מציג/מסתיר את תג הריפליי ליד השם שלך
+    usage: /replay
+  stream:
+    description: מציג/מסתיר את תג השידור החי ליד השם שלך
+    usage: /stream
